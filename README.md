@@ -139,8 +139,8 @@ Na VM:
 
 ```bash
 cd /home/admlnx
-git clone LINK_DO_REPOSITORIO_JAVA GS_java
-git clone LINK_DO_REPOSITORIO_DEVOPS GS_devops
+git clone https://github.com/AstroTrack/GS_java.git
+git clone https://github.com/AstroTrack/GS_devops.git
 ```
 
 Conferir:
